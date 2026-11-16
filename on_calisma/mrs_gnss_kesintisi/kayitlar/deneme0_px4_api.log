@@ -1,0 +1,680 @@
+export UAV_NAME=uav1; export RUN_TYPE=simulation; export UAV_TYPE=x500; export PLATFORM_CONFIG=`ros2 pkg prefix mrs_uav_gazebo_simulator`/share/mrs_uav_gazebo_simulator/config/mrs_uav_system/$UAV_TYPE.yaml; export RMW_IMPLEMENTATION=rmw_zenoh_cpp; export USE_SIM_TIME="true"; export WORLD_FILE=`ros2 pkg prefix mrs_gazebo_common_resources`/share/mrs_gazebo_common_resources/worlds/pine_forest.sdf
+ros2 launch mrs_uav_px4_api api.launch.py
+user@pc:~/mrs/lidar$ export UAV_NAME=uav1; export RUN_TYPE=simulation; export UAV_TYPE=x500; export PLATFORM_CONFIG=`ros2 pkg prefix mrs_uav_gazebo_simulator`/share/mrs_uav_gazebo_simulator/config/mrs_uav_system/$UAV_TYPE.yaml; export RMW_IMPLEMENTATION=rmw_zenoh_cpp; export USE_SIM_TIME="true"; export WORLD_FILE=`ros2 pkg prefix mrs_gazebo_common_resources`/share/mrs_gazebo_common_resources/worlds/pine_forest.sdf
+user@pc:~/mrs/lidar$ ros2 launch mrs_uav_px4_api api.launch.py
+[INFO] [launch]: All log files can be found below /home/user/.ros/log/2026-11-04-20-52-46-668618-msi-4975
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [component_container_events_cbg-1]: process started with pid [5070]
+[component_container_events_cbg-1] [INFO] [1793814767.343237623] [uav1.hw_api_container]: Load Library: /opt/ros/jazzy/lib/libMrsUavHwApi_HwApiManager.so
+[component_container_events_cbg-1] [INFO] [1793814767.355538856] [uav1.hw_api_container]: Found class: rclcpp_components::NodeFactoryTemplate<mrs_uav_hw_api::HwApiManager>
+[component_container_events_cbg-1] [INFO] [1793814767.355610658] [uav1.hw_api_container]: Instantiate class: rclcpp_components::NodeFactoryTemplate<mrs_uav_hw_api::HwApiManager>
+[component_container_events_cbg-1]      configs:        /opt/ros/jazzy/share/mrs_uav_px4_api/config/px4_api.yaml, /opt/ros/jazzy/share/mrs_uav_hw_api/config/hw_api.yaml
+[component_container_events_cbg-1] [INFO] [1793814767.364667691] [uav1.hw_api]: loading config file '/opt/ros/jazzy/share/mrs_uav_px4_api/config/px4_api.yaml'
+[component_container_events_cbg-1] [INFO] [1793814767.365393185] [uav1.hw_api]: loading config file '/opt/ros/jazzy/share/mrs_uav_hw_api/config/hw_api.yaml'
+[component_container_events_cbg-1]      version:        2.0.0.0
+[component_container_events_cbg-1]      hw_interface_plugin:    mrs_uav_px4_api::MrsUavPx4Api
+[component_container_events_cbg-1]      uav_name:       uav1
+[component_container_events_cbg-1]      body_frame_name:        fcu
+[component_container_events_cbg-1]      world_frame_name:       hw_api_world
+[component_container_events_cbg-1]      topic_prefix:   /uav1
+[component_container_events_cbg-1]      timers/diagnostics/rate:        1
+[component_container_events_cbg-1]      timers/mode/rate:       1
+[component_container_events_cbg-1]      publish_rate/gnss:      50
+[component_container_events_cbg-1]      publish_rate/gnss_status:       10
+[component_container_events_cbg-1]      publish_rate/rtk:       50
+[component_container_events_cbg-1]      publish_rate/imu:       500
+[component_container_events_cbg-1]      publish_rate/distance_sensor:   250
+[component_container_events_cbg-1]      publish_rate/altitude:  100
+[component_container_events_cbg-1]      publish_rate/mag_heading:       100
+[component_container_events_cbg-1]      publish_rate/mag_magnetic_field:       100
+[component_container_events_cbg-1]      publish_rate/rc_channels:       100
+[component_container_events_cbg-1]      publish_rate/battery_state:     100
+[component_container_events_cbg-1]      publish_rate/position:  250
+[component_container_events_cbg-1]      publish_rate/velocity:  250
+[component_container_events_cbg-1]      publish_rate/orientation:       250
+[component_container_events_cbg-1]      publish_rate/angular_velocity:  500
+[component_container_events_cbg-1]      publish_rate/odometry:  250
+[component_container_events_cbg-1]      publish_rate/ground_truth:      250
+[component_container_events_cbg-1] [INFO] [1793814767.369263786] [uav1.hw_api]: Subscribed to topic '~/actuator_cmd' -> '/uav1/hw_api/actuator_cmd'
+[component_container_events_cbg-1] [INFO] [1793814767.369886396] [uav1.hw_api]: Subscribed to topic '~/control_group_cmd' -> '/uav1/hw_api/control_group_cmd'
+[component_container_events_cbg-1] [INFO] [1793814767.370222231] [uav1.hw_api]: Subscribed to topic '~/attitude_cmd' -> '/uav1/hw_api/attitude_cmd'
+[component_container_events_cbg-1] [INFO] [1793814767.370591097] [uav1.hw_api]: Subscribed to topic '~/attitude_rate_cmd' -> '/uav1/hw_api/attitude_rate_cmd'
+[component_container_events_cbg-1] [INFO] [1793814767.370952382] [uav1.hw_api]: Subscribed to topic '~/acceleration_hdg_rate_cmd' -> '/uav1/hw_api/acceleration_hdg_rate_cmd'
+[component_container_events_cbg-1] [INFO] [1793814767.371304461] [uav1.hw_api]: Subscribed to topic '~/acceleration_hdg_cmd' -> '/uav1/hw_api/acceleration_hdg_cmd'
+[component_container_events_cbg-1] [INFO] [1793814767.371622643] [uav1.hw_api]: Subscribed to topic '~/velocity_hdg_rate_cmd' -> '/uav1/hw_api/velocity_hdg_rate_cmd'
+[component_container_events_cbg-1] [INFO] [1793814767.371892957] [uav1.hw_api]: Subscribed to topic '~/velocity_hdg_cmd' -> '/uav1/hw_api/velocity_hdg_cmd'
+[component_container_events_cbg-1] [INFO] [1793814767.372264314] [uav1.hw_api]: Subscribed to topic '~/position_cmd' -> '/uav1/hw_api/position_cmd'
+[component_container_events_cbg-1] [INFO] [1793814767.372772777] [uav1.hw_api]: Subscribed to topic '/uav1/control_manager/tracker_cmd' -> '/uav1/control_manager/tracker_cmd'
+[component_container_events_cbg-1] [INFO] [1793814767.373114893] [uav1.hw_api]:  Created publisher on topic '~/capabilities' -> '/uav1/hw_api/capabilities'
+[component_container_events_cbg-1] [INFO] [1793814767.373393329] [uav1.hw_api]:  Created publisher on topic '~/status' -> '/uav1/hw_api/status'
+[component_container_events_cbg-1] [INFO] [1793814767.373648373] [uav1.hw_api]:  Created publisher on topic '~/connected' -> '/uav1/hw_api/connected'
+[component_container_events_cbg-1] [INFO] [1793814767.374195174] [uav1.hw_api]:  Created publisher on topic '~/gnss' -> '/uav1/hw_api/gnss'
+[component_container_events_cbg-1] [INFO] [1793814767.374526893] [uav1.hw_api]:  Created publisher on topic '~/gnss_status' -> '/uav1/hw_api/gnss_status'
+[component_container_events_cbg-1] [INFO] [1793814767.374880922] [uav1.hw_api]:  Created publisher on topic '~/rtk' -> '/uav1/hw_api/rtk'
+[component_container_events_cbg-1] [INFO] [1793814767.375162174] [uav1.hw_api]:  Created publisher on topic '~/distance_sensor' -> '/uav1/hw_api/distance_sensor'
+[component_container_events_cbg-1] [INFO] [1793814767.375409529] [uav1.hw_api]:  Created publisher on topic '~/mag_heading' -> '/uav1/hw_api/mag_heading'
+[component_container_events_cbg-1] [INFO] [1793814767.375936620] [uav1.hw_api]:  Created publisher on topic '~/magnetic_field' -> '/uav1/hw_api/magnetic_field'
+[component_container_events_cbg-1] [INFO] [1793814767.376285450] [uav1.hw_api]:  Created publisher on topic '~/altitude' -> '/uav1/hw_api/altitude'
+[component_container_events_cbg-1] [INFO] [1793814767.376684206] [uav1.hw_api]:  Created publisher on topic '~/imu' -> '/uav1/hw_api/imu'
+[component_container_events_cbg-1] [INFO] [1793814767.376954520] [uav1.hw_api]:  Created publisher on topic '~/rc_channels' -> '/uav1/hw_api/rc_channels'
+[component_container_events_cbg-1] [INFO] [1793814767.377192886] [uav1.hw_api]:  Created publisher on topic '~/rc_rssi' -> '/uav1/hw_api/rc_rssi'
+[component_container_events_cbg-1] [INFO] [1793814767.377443815] [uav1.hw_api]:  Created publisher on topic '~/battery_state' -> '/uav1/hw_api/battery_state'
+[component_container_events_cbg-1] [INFO] [1793814767.377829034] [uav1.hw_api]:  Created publisher on topic '~/position' -> '/uav1/hw_api/position'
+[component_container_events_cbg-1] [INFO] [1793814767.378125231] [uav1.hw_api]:  Created publisher on topic '~/orientation' -> '/uav1/hw_api/orientation'
+[component_container_events_cbg-1] [INFO] [1793814767.378468863] [uav1.hw_api]:  Created publisher on topic '~/velocity' -> '/uav1/hw_api/velocity'
+[component_container_events_cbg-1] [INFO] [1793814767.378853324] [uav1.hw_api]:  Created publisher on topic '~/angular_velocity' -> '/uav1/hw_api/angular_velocity'
+[component_container_events_cbg-1] [INFO] [1793814767.380365609] [uav1.hw_api]:  Created publisher on topic '~/odometry' -> '/uav1/hw_api/odometry'
+[component_container_events_cbg-1] [INFO] [1793814767.380707292] [uav1.hw_api]:  Created publisher on topic '~/ground_truth' -> '/uav1/hw_api/ground_truth'
+[component_container_events_cbg-1] [INFO] [1793814767.381631298] [uav1.hw_api]: Created service: /uav1/hw_api/arming
+[component_container_events_cbg-1] [INFO] [1793814767.382083337] [uav1.hw_api]: Created service: /uav1/hw_api/offboard
+[component_container_events_cbg-1] [INFO] [1793814767.383510283] [uav1.hw_api]: loading the plugin 'mrs_uav_px4_api::MrsUavPx4Api'
+[component_container_events_cbg-1]      configs:        /opt/ros/jazzy/share/mrs_uav_px4_api/config/px4_api.yaml, /opt/ros/jazzy/share/mrs_uav_hw_api/config/hw_api.yaml
+[component_container_events_cbg-1]      simulation:     1
+[component_container_events_cbg-1] [INFO] [1793814767.396489467] [uav1.hw_api]: loading config file '/opt/ros/jazzy/share/mrs_uav_px4_api/config/px4_api.yaml'
+[component_container_events_cbg-1] [INFO] [1793814767.397012117] [uav1.hw_api]: loading config file '/opt/ros/jazzy/share/mrs_uav_hw_api/config/hw_api.yaml'
+[component_container_events_cbg-1]      plugin/mavros_timeout:  1
+[component_container_events_cbg-1]      plugin/mavros_passable_delay:   0.05
+[component_container_events_cbg-1]      plugin/gnss/utm_x:      465711
+[component_container_events_cbg-1]      plugin/gnss/utm_y:      5.24947e+06
+[component_container_events_cbg-1]      plugin/gnss/utm_zone:   32T
+[component_container_events_cbg-1]      plugin/gnss/amsl:       340
+[component_container_events_cbg-1]      plugin/input_mode/control_group:       0
+[component_container_events_cbg-1]      plugin/input_mode/attitude_rate:       1
+[component_container_events_cbg-1]      plugin/input_mode/attitude:     1
+[component_container_events_cbg-1]      plugin/outputs/distance_sensor: 1
+[component_container_events_cbg-1]      plugin/outputs/gnss:    1
+[component_container_events_cbg-1]      plugin/outputs/gnss_status:     1
+[component_container_events_cbg-1]      plugin/outputs/rtk:     0
+[component_container_events_cbg-1]      plugin/outputs/ground_truth:    1
+[component_container_events_cbg-1]      plugin/outputs/imu:     1
+[component_container_events_cbg-1]      plugin/outputs/altitude:        1
+[component_container_events_cbg-1]      plugin/outputs/magnetometer_heading:   1
+[component_container_events_cbg-1]      plugin/outputs/magnetic_field:  1
+[component_container_events_cbg-1]      plugin/outputs/rc_channels:     1
+[component_container_events_cbg-1]      plugin/outputs/rc_rssi: 1
+[component_container_events_cbg-1]      plugin/outputs/battery_state:   1
+[component_container_events_cbg-1]      plugin/outputs/position:        1
+[component_container_events_cbg-1]      plugin/outputs/orientation:     1
+[component_container_events_cbg-1]      plugin/outputs/velocity:        1
+[component_container_events_cbg-1]      plugin/outputs/angular_velocity:       1
+[component_container_events_cbg-1]      plugin/outputs/odometry:        1
+[component_container_events_cbg-1] [INFO] [1793814767.400803660] [uav1.hw_api]: Created client '~/mavros_cmd_out' -> '/uav1/mavros/cmd/command'
+[component_container_events_cbg-1] [INFO] [1793814767.401366597] [uav1.hw_api]: Created client '~/mavros_set_mode_out' -> '/uav1/mavros/set_mode'
+[component_container_events_cbg-1] [INFO] [1793814767.401798926] [uav1.hw_api]: Created service: /uav1/hw_api/ignore_ground_truth_in
+[component_container_events_cbg-1] [INFO] [1793814767.402638351] [uav1.hw_api]: Subscribed to topic '~/ground_truth_in' -> '/uav1/ground_truth'
+[component_container_events_cbg-1] [INFO] [1793814767.403806895] [uav1.hw_api]: Subscribed to topic '~/mavros_state_in' -> '/uav1/mavros/state'
+[component_container_events_cbg-1] [INFO] [1793814767.404736532] [uav1.hw_api]: Subscribed to topic '~/mavros_local_position_in' -> '/uav1/mavros/local_position/odom'
+[component_container_events_cbg-1] [INFO] [1793814767.406014026] [uav1.hw_api]: Subscribed to topic '~/mavros_odometry_in' -> '/uav1/mavros/odometry/in'
+[component_container_events_cbg-1] [INFO] [1793814767.406976044] [uav1.hw_api]: Subscribed to topic '~/mavros_global_position_in' -> '/uav1/mavros/global_position/global'
+[component_container_events_cbg-1] [INFO] [1793814767.408016147] [uav1.hw_api]: Subscribed to topic '~/mavros_garmin_in' -> '/uav1/mavros/garmin'
+[component_container_events_cbg-1] [INFO] [1793814767.408548327] [uav1.hw_api]: Subscribed to topic '~/mavros_imu_in' -> '/uav1/mavros/imu/data'
+[component_container_events_cbg-1] [INFO] [1793814767.409188698] [uav1.hw_api]: Subscribed to topic '~/mavros_magnetometer_in' -> '/uav1/mavros/global_position/compass_hdg'
+[component_container_events_cbg-1] [INFO] [1793814767.409830261] [uav1.hw_api]: Subscribed to topic '~/mavros_magnetic_field_in' -> '/uav1/mavros/imu/mag'
+[component_container_events_cbg-1] [INFO] [1793814767.411197425] [uav1.hw_api]: Subscribed to topic '~/mavros_altitude_in' -> '/uav1/mavros/altitude'
+[component_container_events_cbg-1] [INFO] [1793814767.412532533] [uav1.hw_api]: Subscribed to topic '~/mavros_gps_status_raw_in' -> '/uav1/mavros/gpsstatus/gps1/raw'
+[component_container_events_cbg-1] [INFO] [1793814767.413372716] [uav1.hw_api]: Subscribed to topic '~/mavros_rc_in' -> '/uav1/mavros/rc/in'
+[component_container_events_cbg-1] [INFO] [1793814767.413892875] [uav1.hw_api]: Subscribed to topic '~/mavros_extended_state_in' -> '/uav1/mavros/extended_state'
+[component_container_events_cbg-1] [INFO] [1793814767.414347297] [uav1.hw_api]: Subscribed to topic '~/mavros_battery_in' -> '/uav1/mavros/battery'
+[component_container_events_cbg-1] [INFO] [1793814767.414827603] [uav1.hw_api]:  Created publisher on topic '~/mavros_attitude_setpoint_out' -> '/uav1/mavros/setpoint_raw/attitude'
+[component_container_events_cbg-1] [INFO] [1793814767.415215204] [uav1.hw_api]:  Created publisher on topic '~/mavros_actuator_control_out' -> '/uav1/mavros/actuator_control'
+[component_container_events_cbg-1] [INFO] [1793814767.415533928] [uav1.hw_api]: initialized
+[component_container_events_cbg-1] [INFO] [1793814767.415620025] [uav1.hw_api]: initialized
+[INFO] [launch_ros.actions.load_composable_nodes]: Loaded node '/uav1/hw_api' in container '/uav1/hw_api_container'
+[component_container_events_cbg-1] [INFO] [1793814788.665795986] [uav1.hw_api]: main timer spinning
+[component_container_events_cbg-1] [WARN] [1793814789.564530369] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 1s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814789.564687788] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 1.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814789.565675043] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 1.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814789.565882891] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 1s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814789.565996696] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 1.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814789.566173781] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 1s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814789.566294109] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 1.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814789.566294693] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 1.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814789.566415508] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 1.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814789.566175728] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 1s (0 publishers on this topic)
+[component_container_events_cbg-1] [INFO] [1793814789.567513647] [uav1.hw_api]: timerStatus() spinning
+[component_container_events_cbg-1] [WARN] [1793814789.567538082] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 1.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [INFO] [1793814789.571172455] [uav1.hw_api]: timerCapabilities() spinning
+[component_container_events_cbg-1] [WARN] [1793814790.578050846] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 2.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814790.580876899] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 2.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814790.580986129] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 2s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814790.581384496] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 2.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814790.581469972] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 2s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814790.581699043] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 2.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814790.581756189] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 2.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814790.581791431] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 2.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814790.581900466] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 2s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814790.582704210] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 2s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814790.582056425] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 2.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814791.596110590] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 3.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814791.596259248] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 3s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814791.596534951] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 3.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814791.596708823] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 3s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814791.596891651] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 3.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814791.597027750] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 3.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814791.597067178] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 3.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814791.597488813] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 3s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814791.597899934] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 3s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814791.598349801] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 3.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814791.598594837] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 3.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814792.596304450] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 4.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814792.596479490] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 4s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814792.596667673] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 4.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814792.596906284] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 4s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814792.597090086] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 4.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814792.597215671] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 4.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814792.597241859] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 4.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814792.597666512] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 4s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814792.598125141] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 4s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814792.598550572] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 4.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814792.598705071] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 4.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814793.596502106] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 5.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814793.596616885] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 5s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814793.596906022] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 5.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814793.597030147] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 5s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814793.597282972] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 5.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814793.597411478] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 5.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814793.597425205] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 5.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814793.597851610] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 5s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814793.598225542] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 5s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814793.598698189] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 5.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814793.598818420] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 5.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814794.596720206] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 6.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814794.596797796] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 6s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814794.597014504] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 6.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814794.597208625] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 6s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814794.597453078] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 6.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814794.597552864] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 6.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814794.597593655] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 6.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814794.598114395] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 6s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814794.598459803] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 6s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814794.598886402] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 6.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814794.598985702] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 6.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814795.596952325] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 7.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814795.596966150] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 7s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814795.597220435] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 7.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814795.597341542] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 7s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814795.597615006] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 7.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814795.597652584] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 7.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814795.597796276] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 7.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814795.598250914] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 7s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814795.598692506] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 7s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814795.599055632] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 7.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814795.599158923] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 7.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814796.604334424] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 8.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814796.604448288] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 8.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814796.607292557] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 8.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814796.607317429] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 8s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814796.607413416] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 8.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814796.607645711] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 8s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814796.607855951] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 8.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814796.607929691] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 8.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814796.608084748] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 8.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814796.608507755] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 8s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814796.609007124] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 8s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814797.612831405] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 9.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814797.612831405] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 9.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814797.612860745] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 9s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814797.612866769] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 9s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814797.613264322] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 9.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814797.613279963] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 9.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814797.613339033] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 9.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814797.613726870] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 9s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814797.614279383] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 9s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814797.614643903] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 9.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814797.614651189] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 9.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814798.613014951] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 10.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814798.613130758] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 10.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814798.613208578] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 10s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814798.613250840] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 10s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814798.613427368] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 10.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814798.613562898] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 10.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814798.613565618] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 10.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814798.613911873] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 10s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814798.614777512] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 10s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814798.614822980] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 10.005000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814798.614835804] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 10.005000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814799.613309447] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 11.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814799.613320328] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 11.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814799.613481797] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 11s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814799.613383089] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 11s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814799.613625876] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 11.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814799.613743044] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 11.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814799.613811245] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 11.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814799.614138944] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 11s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814799.615281082] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 11s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814800.115252628] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 11.505000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814800.115255931] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 11.505000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814800.610534374] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 12s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814800.613566247] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 12.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814800.613683317] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 12s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814800.613747438] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 12s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814800.613684580] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 12.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814800.613827202] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 12.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814800.613923772] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 12.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814800.613990128] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 12.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814800.614327834] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 12s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814801.610538283] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 13.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814801.610557520] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 13.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814801.610760279] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 13s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814801.613739495] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 13.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814801.613893386] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 13s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814801.613952941] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 13s (0 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814801.613958673] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 13.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814801.614059713] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 13.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814801.614041934] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 13.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814801.614127526] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 13.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814801.614507106] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 13s (0 publishers on this topic)
+[component_container_events_cbg-1] [INFO] [1793814802.848449148] [uav1.hw_api]: getting Mavros state
+[component_container_events_cbg-1] [WARN] [1793814802.848491604] [uav1.hw_api]: Mavros reports the FCU as disconnected
+[component_container_events_cbg-1] [WARN] [1793814804.581516091] [uav1.hw_api]: Did not receive Mavros state for more than '13.500 s'
+[component_container_events_cbg-1] [WARN] [1793814805.113673025] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 14s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814805.114521992] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 14.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814805.114685419] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 14.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814805.115062544] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 14s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814805.115760215] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 14.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814805.116037673] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 14.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814805.116604816] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 14.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814805.117103831] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 14.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814805.117560826] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 14s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814805.117562864] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 14.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814805.668897359] [uav1.hw_api]: Did not receive Mavros state for more than '14.500 s'
+[component_container_events_cbg-1] [WARN] [1793814805.670221178] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 1.065s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814806.190028876] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 15.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814806.190101565] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 15.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814806.190448217] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 15s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814806.191158795] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 15.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814806.191534464] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 15.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814806.192052889] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 15.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814806.192609357] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 15.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814806.192990752] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 15s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814806.193050921] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 15.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814806.194152308] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 15s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814806.760716006] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 2.065s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814806.760734931] [uav1.hw_api]: Did not receive Mavros state for more than '15.500 s'
+[component_container_events_cbg-1] [WARN] [1793814807.274894103] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 16s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814807.274905264] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 16s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814807.276079727] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 16.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814807.276199386] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 16s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814807.276243542] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 16.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814807.276856977] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 16.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814807.278123052] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 16.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814807.278446025] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 16.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814807.278520169] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 16.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814807.278554038] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 16.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814807.846342858] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 3.065s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814807.847511693] [uav1.hw_api]: Did not receive Mavros state for more than '16.500 s'
+[component_container_events_cbg-1] [WARN] [1793814808.490482366] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 17s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814808.490675296] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 17s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814808.491528145] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 17.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814808.491623834] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 17.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814808.491654500] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 17s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814808.492381868] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 17.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814808.493635133] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 17.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814808.493934329] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 17.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814808.494117069] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 17.005000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814808.494172580] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 17.005000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814809.085425432] [uav1.hw_api]: Did not receive Mavros state for more than '17.500 s'
+[component_container_events_cbg-1] [WARN] [1793814809.086968577] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 4.065s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814809.587831530] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 18.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814809.589307809] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 18.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814809.589340999] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 18.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814809.591048833] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 18s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814809.591066690] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 18s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814809.591980291] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 18.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814809.592143038] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 18.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814809.592229799] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 18s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814810.089673978] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 18.500000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814810.089687079] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 18.500000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814810.091679746] [uav1.hw_api]: Did not receive Mavros state for more than '18.500 s'
+[component_container_events_cbg-1] [WARN] [1793814810.092323071] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 5.065s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814810.599583946] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 19.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814810.599689339] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 19.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814810.600323930] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 19.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814810.601455110] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 19s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814810.601455401] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 19s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814810.602239347] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 19.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814810.602451589] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 19s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814810.602456150] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 19.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814811.099996504] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 19.500000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814811.100026394] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 19.500000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814811.102628322] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 6.065s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814811.102830859] [uav1.hw_api]: Did not receive Mavros state for more than '19.500 s'
+[component_container_events_cbg-1] [WARN] [1793814811.650059799] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 20.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814811.650600501] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 20.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814811.651735393] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 20.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814811.651791987] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 20s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814811.651963711] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 20s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814811.652422773] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 20.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814811.652717490] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 20s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814811.652866595] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 20.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814812.252241575] [uav1.hw_api]: Did not receive Mavros state for more than '20.500 s'
+[component_container_events_cbg-1] [WARN] [1793814812.253079808] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 7.065s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814812.255604216] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 20.505000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814812.255606740] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 20.505000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814812.750559962] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 21.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814812.750914379] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 21.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814812.752151587] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 21s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814812.752184204] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 21.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814812.752377866] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 21s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814812.752778199] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 21.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814812.753053210] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 21s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814812.753327638] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 21.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814813.253073498] [uav1.hw_api]: Did not receive Mavros state for more than '21.500 s'
+[component_container_events_cbg-1] [WARN] [1793814813.253306475] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 8.065s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814813.750792648] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 22.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814813.750983593] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 22.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814813.751006405] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 22.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814813.751165509] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 22.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814813.752365925] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 22s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814813.752379225] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 22.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814813.752512604] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 22s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814813.753041657] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 22.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814813.753268713] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 22s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814813.753527998] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 22.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814814.253530036] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 9.065s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814814.254068699] [uav1.hw_api]: Did not receive Mavros state for more than '22.500 s'
+[component_container_events_cbg-1] [WARN] [1793814814.767715062] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 23.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814814.767715353] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 23s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814814.767729138] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 23s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814814.768319930] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 23.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814814.768434574] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 23s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814814.768774333] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 23.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814814.771054794] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 23.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814814.771307380] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 23.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814814.771307477] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 23.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814814.772078341] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 23.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814815.288992019] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 10.065s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814815.290474338] [uav1.hw_api]: Did not receive Mavros state for more than '23.505 s'
+[component_container_events_cbg-1] [WARN] [1793814815.786426743] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 24.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814815.786576334] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 24.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814815.786621667] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 24.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814815.787396511] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 24.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814815.788134856] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 24.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814815.788136312] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 24s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814815.788191547] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 24s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814815.788611780] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 24.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814815.788733122] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 24s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814815.789167431] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 24.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814816.349453453] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 11.065s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814816.462423832] [uav1.hw_api]: Did not receive Mavros state for more than '24.600 s'
+[component_container_events_cbg-1] [WARN] [1793814816.957135341] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 25.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814816.957220766] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 25.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814816.957272312] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 25.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814816.958063465] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 25.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814816.958791034] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 25.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814816.959007509] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 25s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814816.959011198] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 25s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814816.959322417] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 25.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814816.959989994] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 25s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814816.960075516] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 25.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814817.555740912] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 12.065s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814817.654959894] [uav1.hw_api]: Did not receive Mavros state for more than '25.600 s'
+[component_container_events_cbg-1] [WARN] [1793814818.142970000] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 26.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814818.143202298] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 26.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814818.143414793] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 26.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814818.144169931] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 26.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814818.144364856] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 26s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814818.144366991] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 26s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814818.144728592] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 26.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814818.145366465] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 26s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814818.145560127] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 26.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814818.147789333] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 26.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814818.651214101] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 13.065s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814818.753321907] [uav1.hw_api]: Did not receive Mavros state for more than '26.600 s'
+[component_container_events_cbg-1] [WARN] [1793814819.151100136] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 27s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814819.151679668] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 27.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814819.153149367] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 27.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814819.153366619] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 27.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814819.153499416] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 27.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814819.153620467] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 27.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814819.154486658] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 27.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814819.154671584] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 27s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814819.154760503] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 27s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814819.154976687] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 27.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814819.661588500] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/state' for 14.065s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814819.779667985] [uav1.hw_api]: Did not receive Mavros state for more than '27.600 s'
+[component_container_events_cbg-1] [WARN] [1793814820.318859719] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/gpsstatus/gps1/raw' for 28.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814820.319095010] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/altitude' for 28.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814820.319175742] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/local_position/odom' for 28.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814820.320051542] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 28.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814820.320517844] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 28s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814820.320867036] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/mag' for 28.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814820.320944267] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/garmin' for 28s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814820.321740599] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/imu/data' for 28s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814820.321744003] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 28.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814820.322118776] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/odometry/in' for 28.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [INFO] [1793814820.581621644] [uav1.hw_api]: getting Gps Status Raw
+[component_container_events_cbg-1] [INFO] [1793814820.602280267] [uav1.hw_api]: getting magnetic field
+[component_container_events_cbg-1] [INFO] [1793814820.623066895] [uav1.hw_api]: getting Mavros's local odometry
+[component_container_events_cbg-1] [INFO] [1793814820.623354613] [uav1.hw_api]: getting Mavros's odometry in
+[component_container_events_cbg-1] [INFO] [1793814820.779383348] [uav1.hw_api]: getting Altitude
+[component_container_events_cbg-1] [INFO] [1793814820.779530709] [uav1.hw_api]: getting distnace sensor
+[component_container_events_cbg-1] [INFO] [1793814820.841899055] [uav1.hw_api]: getting battery
+[component_container_events_cbg-1] [INFO] [1793814821.642692211] [uav1.hw_api]: getting IMU
+[component_container_events_cbg-1] [WARN] [1793814822.221172573] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 29.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814822.222610095] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/global' for 29s (1 publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814822.223664673] [uav1.hw_api]: Did not receive any message from topic '/uav1/mavros/global_position/compass_hdg' for 29.000000s (1 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [INFO] [1793814823.524812841] [uav1.hw_api]: getting NavSat fix
+[component_container_events_cbg-1] [INFO] [1793814823.524966427] [uav1.hw_api]: getting magnetometer heading
+[component_container_events_cbg-1] [WARN] [1793814824.077734906] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 30.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814825.976596892] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 31.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814827.907705369] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 32.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814830.194274990] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 33.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814832.160331019] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 34.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814834.141475024] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 35.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [INFO] [1793814835.080125726] [uav1.hw_api]: arming
+[component_container_events_cbg-1] [INFO] [1793814835.080198077] [uav1.hw_api]: calling for arming
+[component_container_events_cbg-1] [INFO] [1793814835.115909423] [uav1.hw_api]: service call for arming was successful
+[component_container_events_cbg-1] [INFO] [1793814835.131813375] [uav1.hw_api]: getting attitude rate cmd
+[component_container_events_cbg-1] [WARN] [1793814836.096797385] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 36.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [INFO] [1793814837.003178520] [uav1.hw_api]: switching to offboard
+[component_container_events_cbg-1] [WARN] [1793814838.213254801] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 37.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814840.394436457] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 38.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814842.592442550] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 39.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814844.546385025] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 40.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814846.557682793] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 41.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814848.623932886] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 42.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814850.645500822] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 43.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814852.969459724] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 44.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814855.091289416] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 45.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814857.010142714] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 46.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814858.864040967] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 47.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814860.763103140] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 48.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814862.715964342] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 49.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814864.587168069] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 50.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814866.455934191] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 51.005000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814869.198190432] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 52.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814871.020752422] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 53.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814872.862131616] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 54.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814874.688351083] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 55.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814876.564600014] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 56.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814878.456362278] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 57.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814880.307824727] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 58.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814882.144536898] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 59.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814883.987431232] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 60.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814885.799925833] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 61.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814887.607242933] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 62.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814889.528903764] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 63.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814891.438235011] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 64.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814893.294572017] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 65.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814895.177837917] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 66.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814897.039387169] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 67.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814898.900794705] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 68.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814900.732628075] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 69.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814902.586701834] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 70.500000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814904.413332082] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 71.505000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814907.131819112] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 73.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814908.962976488] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 74.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814910.804802059] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 75.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814912.686074828] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 76.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814914.588495898] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 77.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814916.445013923] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 78.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814918.321390050] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 79.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814920.493471896] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 80.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814922.516025832] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 81.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814924.452563755] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 82.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814926.288967013] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 83.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814928.105470864] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 84.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814929.967309100] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 85.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814931.833573167] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 86.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814933.880280602] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 87.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814935.923051135] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 88.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814937.814165536] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 89.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814939.671107456] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 90.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814941.863942427] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 91.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814944.046192802] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 92.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814945.962614255] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 93.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814947.834043204] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 94.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814949.975702364] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 95.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814952.132718124] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 96.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814954.011176677] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 97.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814955.852558319] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 98.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814957.708906632] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 99.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814959.545612227] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 100.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814961.405605077] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 101.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814963.314280628] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 102.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814965.175400954] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 103.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814967.016537869] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 104.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814968.887725985] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 105.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814970.701682400] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 106.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814972.597958377] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 107.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814974.479342495] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 108.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814976.298158616] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 109.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814978.249515731] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 110.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814980.201329912] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 111.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814982.229694137] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 112.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814984.486693091] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 113.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814986.470385354] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 114.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814988.296486283] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 115.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814990.130337216] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 116.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814992.004451846] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 117.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814994.009169172] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 118.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814996.196968113] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 119.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814998.054187974] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 120.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793814999.950798736] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 121.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815001.932157201] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 122.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815003.865469064] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 123.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815005.777412753] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 124.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815007.698668140] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 125.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815009.569959928] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 126.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815011.457219716] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 127.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815013.287441036] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 128.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815015.177237544] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 129.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815017.053892549] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 130.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815018.965786345] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 131.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815020.822012744] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 132.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815022.649048176] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 133.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815024.525710505] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 134.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815026.367184136] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 135.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815028.209967938] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 136.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815030.061277358] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 137.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815031.912400079] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 138.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815033.766064299] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 139.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815035.616038190] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 140.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815037.480037106] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 141.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815039.378349141] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 142.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815041.254551374] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 143.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815043.106005805] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 144.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815044.962366267] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 145.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815046.829894673] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 146.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815048.739258804] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 147.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815050.696149775] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 148.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815052.785224960] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 149.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815055.188298775] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 150.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815057.257269274] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 151.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815059.179344165] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 152.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815061.506162727] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 153.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815063.642620947] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 154.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815065.654728562] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 155.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815067.690330843] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 156.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815069.715708246] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 157.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815072.073583953] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 158.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815074.151039145] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 159.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815076.219185149] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 160.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815078.180901562] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 161.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815080.175056579] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 162.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815082.159197895] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 163.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815084.140269824] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 164.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815086.120573478] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 165.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815088.127004840] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 166.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815090.108541296] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 167.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815092.099828489] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 168.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815094.111417037] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 169.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815096.301004040] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 170.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815098.338172883] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 171.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815100.326167839] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 172.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815102.295786636] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 173.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815104.306562586] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 174.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815106.909484088] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 175.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815109.351527300] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 176.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815111.397733647] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 177.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815113.455161102] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 178.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815115.351683758] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 179.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815117.263008856] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 180.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815119.306607522] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 181.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815121.478838560] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 182.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815123.446912960] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 183.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815125.428490006] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 184.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815127.344795270] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 185.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815129.366395541] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 186.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815131.382867580] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 187.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815133.374327990] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 188.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815135.391722398] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 189.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815137.353535587] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 190.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815139.404260607] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 191.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815141.510955758] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 192.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815143.542475109] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 193.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815145.033848120] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 194.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815146.214460008] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 195.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815147.580401910] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 196.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815149.056830449] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 197.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815150.419167836] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 198.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815151.717343210] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 199.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815152.975633675] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 200.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815154.482649093] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 201.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815156.381287225] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 202.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815158.473028098] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 203.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815160.554818671] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 204.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815162.781370236] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 205.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [INFO] [1793815164.720384684] [uav1.hw_api]: disarming
+[component_container_events_cbg-1] [INFO] [1793815164.720440984] [uav1.hw_api]: calling for disarming
+[component_container_events_cbg-1] [INFO] [1793815164.736298882] [uav1.hw_api]: service call for disarming was successful
+[component_container_events_cbg-1] [WARN] [1793815164.777684777] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 206.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815166.010376731] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 207.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815167.526693551] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 208.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815169.132683061] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 209.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815171.178466118] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 210.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815173.568008416] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 211.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815175.584659662] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 212.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815177.603186208] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 213.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815179.637576358] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 214.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815181.737933720] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 215.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815183.826339481] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 216.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815186.377541556] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 217.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815188.931784147] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 218.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815191.239677650] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 219.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815193.362773318] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 220.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815195.419228257] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 221.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815197.742841822] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 222.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815199.794860272] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 223.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815201.903582420] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 224.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815203.923520371] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 225.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815205.899981221] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 226.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815207.931243953] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 227.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815209.977642164] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 228.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815212.020124394] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 229.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815213.969393992] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 230.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815215.960785003] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 231.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815218.193960430] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 232.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815220.506023212] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 233.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815223.683079786] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 234.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815227.504718549] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 235.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815230.296156937] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 236.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815232.392518408] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 237.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815234.423999693] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 238.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815236.440755530] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 239.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815238.517596736] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 240.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815240.699068992] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 241.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815242.725439022] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 242.000000s (0 QoS-compatible publishers on this topic)
+[component_container_events_cbg-1] [WARN] [1793815244.732259768] [uav1.hw_api]: Did not receive any message from topic '/uav1/ground_truth' for 243.000000s (0 QoS-compatible publishers on this topic)
+
