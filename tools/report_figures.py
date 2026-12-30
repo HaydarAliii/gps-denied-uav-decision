@@ -45,7 +45,7 @@ def architecture(out):
     box(2.6, 1.9, 2.0, 0.8, 'RTAB-Map\nrgbd_odometry (camera)', '#e3f2fd')
     box(5.2, 2.4, 2.0, 1.0, 'odometry bridge\n(C++): quality gate,\ncamera cross-check', '#fff3e0')
     box(5.2, 0.6, 2.0, 1.0, 'decision node (C++)\nstop, wait 4 s,\ncontinue or land', '#fff3e0')
-    box(7.8, 0.6, 2.0, 1.0, 'Edge AI model\nMLP, 8 inputs\n(ONNX, planned)', '#f3e5f5')
+    box(7.8, 0.6, 2.0, 1.0, 'Edge AI model\nMLP, 8 inputs\n(ONNX Runtime)', '#f3e5f5')
     box(7.8, 2.4, 2.0, 1.0, 'PX4 autopilot\nEKF2 + mission\n(unchanged)', '#e8f5e9')
     arrow((2.0, 3.4), (2.6, 3.4))
     arrow((2.0, 3.1), (2.6, 2.3))
