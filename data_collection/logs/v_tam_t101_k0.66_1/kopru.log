@@ -1,0 +1,4 @@
+[INFO] [1798305799.459812664] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/clock (gz.msgs.Clock) -> /clock (rosgraph_msgs/msg/Clock)] (Lazy 0)
+[INFO] [1798305799.461793698] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/lidar_3d/points (gz.msgs.PointCloudPacked) -> /lidar_3d/points (sensor_msgs/msg/PointCloud2)] (Lazy 0)
+[INFO] [1798305799.465713806] [ros_gz_bridge]: Creating GZ->ROS Bridge: [/gercek_konum (gz.msgs.Odometry) -> /gercek_konum (nav_msgs/msg/Odometry)] (Lazy 0)
+[INFO] [1798306187.343843778] [rclcpp]: signal_handler(SIGINT/SIGTERM)

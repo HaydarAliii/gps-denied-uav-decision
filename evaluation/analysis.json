@@ -1,0 +1,177 @@
+{
+  "scenarios": 30,
+  "flights": 90,
+  "distribution": {
+    "conservative": {
+      "4": 2,
+      "3": 13,
+      "2": 15,
+      "1": 0
+    },
+    "rule": {
+      "4": 12,
+      "3": 12,
+      "2": 3,
+      "1": 3
+    },
+    "edge_ai": {
+      "4": 10,
+      "3": 13,
+      "2": 7,
+      "1": 0
+    }
+  },
+  "median_level": {
+    "conservative": 2.5,
+    "rule": 3.0,
+    "edge_ai": 3.0
+  },
+  "decision_reason": {
+    "conservative": {
+      "threshold_or_model": 23,
+      "bridge_reject": 5,
+      "continue": 2
+    },
+    "rule": {
+      "bridge_reject": 15,
+      "continue": 15
+    },
+    "edge_ai": {
+      "threshold_or_model": 15,
+      "continue": 9,
+      "bridge_reject": 6
+    }
+  },
+  "median_decision_time_s": {
+    "conservative": 4.1,
+    "rule": 8.28,
+    "edge_ai": 4.11
+  },
+  "primary_clmm": [
+    {
+      "comparison": "edge_ai - conservative",
+      "odds_ratio": 4.05620547237992,
+      "lower95": 1.47229131967698,
+      "upper95": 11.1749642304313,
+      "p": 0.0067665299311797,
+      "p_holm": 0.0135330598623594
+    },
+    {
+      "comparison": "edge_ai - rule",
+      "odds_ratio": 0.852196838484825,
+      "lower95": 0.311806184739494,
+      "upper95": 2.32913741634178,
+      "p": 0.755205282387183,
+      "p_holm": 0.755205282387183
+    },
+    {
+      "comparison": "rule - conservative",
+      "odds_ratio": 4.75971427617744,
+      "lower95": 1.65575462996025,
+      "upper95": 13.6825104281249,
+      "p": 0.0037796120826138,
+      "p_holm": 0.0113388362478414
+    }
+  ],
+  "scenario_sd": 0.932697974407107,
+  "friedman": {
+    "statistic": 8.449999999999987,
+    "p": 0.014625334709594316
+  },
+  "wilcoxon": [
+    {
+      "comparison": "edge_ai - conservative",
+      "better": 8,
+      "worse": 0,
+      "equal": 22,
+      "p": 0.0046777349810472576,
+      "p_holm": 0.014033204943141774
+    },
+    {
+      "comparison": "edge_ai - rule",
+      "better": 3,
+      "worse": 3,
+      "equal": 24,
+      "p": 1.0,
+      "p_holm": 1.0
+    },
+    {
+      "comparison": "rule - conservative",
+      "better": 10,
+      "worse": 3,
+      "equal": 17,
+      "p": 0.009534668141143544,
+      "p_holm": 0.01906933628228709
+    }
+  ],
+  "arrival": {
+    "rate": {
+      "conservative": 0.06666666666666667,
+      "rule": 0.4,
+      "edge_ai": 0.3333333333333333
+    },
+    "cochran_q": 15.272727272727273,
+    "p": 0.0004825801020447389,
+    "mcnemar": [
+      {
+        "comparison": "edge_ai - conservative",
+        "only_first": 8,
+        "only_second": 0,
+        "p": 0.0078125,
+        "p_holm": 0.015625
+      },
+      {
+        "comparison": "edge_ai - rule",
+        "only_first": 1,
+        "only_second": 3,
+        "p": 0.625,
+        "p_holm": 0.625
+      },
+      {
+        "comparison": "rule - conservative",
+        "only_first": 10,
+        "only_second": 0,
+        "p": 0.001953125,
+        "p_holm": 0.005859375
+      }
+    ]
+  },
+  "failed": {
+    "rate": {
+      "conservative": 0.0,
+      "rule": 0.1,
+      "edge_ai": 0.0
+    },
+    "cochran_q": 6.0,
+    "p": 0.04978706836786395,
+    "mcnemar": [
+      {
+        "comparison": "edge_ai - conservative",
+        "only_first": 0,
+        "only_second": 0,
+        "p": 1.0,
+        "p_holm": 1.0
+      },
+      {
+        "comparison": "edge_ai - rule",
+        "only_first": 0,
+        "only_second": 3,
+        "p": 0.25,
+        "p_holm": 0.75
+      },
+      {
+        "comparison": "rule - conservative",
+        "only_first": 3,
+        "only_second": 0,
+        "p": 0.25,
+        "p_holm": 0.75
+      }
+    ]
+  },
+  "safety": {
+    "difference_pp": 0.0,
+    "lower95": 0.0,
+    "upper95": 0.0,
+    "limit_pp": 5.0
+  }
+}

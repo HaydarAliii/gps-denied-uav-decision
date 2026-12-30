@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sdf version="1.9">
+  <model name="x500_lidar_camera">
+    <!-- x500_lidar_flow (3D LiDAR, optical flow, range finder, ground truth publisher) and a forward-looking depth camera. -->
+    <include merge="true">
+      <uri>model://x500_lidar_flow</uri>
+    </include>
+
+    <!-- OAK-D Lite class depth camera. Mount point and field of view from the PX4 x500_depth model (OakD-Lite,
+         StereoOV7251). rgbd_camera gives the colour and depth images with the same intrinsics: rgbd_odometry needs
+         them to overlap pixel by pixel (the rtabmap_drone_example ros2 branch also scaled the colour camera to 640x480). -->
+    <link name="camera_link">
+      <!-- Tilted 45 degrees down: with a level camera the image turned to sky when the nose rose during braking
+           (22.12). At 8 m the ground stays within the 19.1 m depth range from about 25 degrees, vertical FOV 58 degrees. -->
+      <pose relative_to="base_link">0.12 0.03 0.242 0 0.785398 0</pose>
+      <inertial>
+        <mass>0.061</mass>
+        <inertia>
+          <ixx>0.00004</ixx><iyy>0.00001</iyy><izz>0.00004</izz>
+          <ixy>0</ixy><ixz>0</ixz><iyz>0</iyz>
+        </inertia>
+      </inertial>
+      <visual name="body">
+        <geometry><box><size>0.0175 0.091 0.028</size></box></geometry>
+        <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.2 0.2 0.2 1</diffuse></material>
+      </visual>
+      <sensor name="camera" type="rgbd_camera">
+        <gz_frame_id>camera_optical</gz_frame_id>
+        <topic>camera</topic>
+        <!-- OAK-D Lite can do 30 Hz. 15 Hz so that the simulation does not slow down together with the LiDAR and flow camera -->
+        <update_rate>15</update_rate>
+        <always_on>1</always_on>
+        <visualize>false</visualize>
+        <camera>
+          <horizontal_fov>1.274</horizontal_fov>
+          <image><width>640</width><height>480</height></image>
+          <clip><near>0.2</near><far>19.1</far></clip>
+        </camera>
+      </sensor>
+    </link>
+    <joint name="camera_joint" type="fixed">
+      <parent>base_link</parent>
+      <child>camera_link</child>
+    </joint>
+  </model>
+</sdf>

@@ -1,0 +1,8 @@
+[INFO] [1798594946.037962737] [odometri_koprusu]: basladi: en_az_eslesme=0.24 en_cok_varyans=1.00
+[INFO] [1798594949.728808162] [odometri_koprusu]: LiDAR ile PX4 arasindaki yon farki 90.0 derece, konum kuzey-dogu cercevesinde verilecek
+[INFO] [1798594949.728850622] [odometri_koprusu]: odometri saglikli, PX4'e veriliyor (eslesme 0.47)
+[INFO] [1798594950.639269491] [odometri_koprusu]: kamera PX4 konumuna hizalandi
+[INFO] [1798594950.721508717] [odometri_koprusu]: kamera LiDAR cercevesine hizalandi
+[ERROR] [1798595017.755844869] [odometri_koprusu]: LiDAR kameradan 1.23 m ayristi (sinir 1.18 m, GPS'siz yol 9 m), GPS donene kadar REDDEDILDI
+[WARN] [1798595017.816247605] [odometri_koprusu]: LiDAR yok, PX4'e kamera konumu veriliyor
+[INFO] [1798595049.767829764] [rclcpp]: signal_handler(SIGINT/SIGTERM)

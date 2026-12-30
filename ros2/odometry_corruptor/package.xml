@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>odometry_corruptor</name>
+  <version>0.1.0</version>
+  <description>Test node: adds fake dropouts and position shifts to odometry messages</description>
+  <maintainer email="noreply@example.com">gps-denied-uav-decision</maintainer>
+  <license>TODO</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>nav_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>rtabmap_msgs</depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

@@ -1,0 +1,10 @@
+|--- remaining_time_s <= 63.57
+|   |--- variance_before <= 0.01
+|   |   |--- class: 1
+|   |--- variance_before >  0.01
+|   |   |--- class: 0
+|--- remaining_time_s >  63.57
+|   |--- inlier_ratio_last <= 0.30
+|   |   |--- class: 1
+|   |--- inlier_ratio_last >  0.30
+|   |   |--- class: 0

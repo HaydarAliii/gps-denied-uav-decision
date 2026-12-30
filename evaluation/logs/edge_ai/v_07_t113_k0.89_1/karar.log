@@ -1,0 +1,6 @@
+[INFO] [1798594507.345261087] [karar_dugumu]: edge_ai: model ~/GP/Veri_Toplama/model_np/mlp.onnx esik 0.984346
+[INFO] [1798594507.346747506] [karar_dugumu]: karar_yontemi edge_ai
+[INFO] [1798594507.355445938] [karar_dugumu]: basladi: en_uzun_bekleme=4.0 s donus_onayi=0.5 s
+[WARN] [1798594657.605638102] [karar_dugumu]: DURUM NORMAL > GPS_KAYBI t=114.192 hold=1
+[WARN] [1798594663.293763836] [karar_dugumu]: edge_ai karar DEVAM p=0.999001 kalan_yol=36.2 m yk_once=0.064 yk_ort=0.071 var=0.01256 esl=0.320 icp=8042 kf_once=0.132 kf_son=0.640 durum=GPS_KAYBI
+[INFO] [1798594703.340827222] [rclcpp]: signal_handler(SIGINT/SIGTERM)

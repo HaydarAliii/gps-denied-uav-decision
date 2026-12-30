@@ -1,0 +1,8 @@
+{
+ "threshold": 0.984345534482278,
+ "flights": 198,
+ "flights_with_increase": 39,
+ "max_increase": 0.025849156268952234,
+ "flights_with_flip": 0,
+ "farthest_continue_m": 390.0
+}

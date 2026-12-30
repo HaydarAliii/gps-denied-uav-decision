@@ -1,0 +1,23 @@
+[INFO] [1798398051.323271877] [odometri_koprusu]: basladi: en_az_eslesme=0.24 en_cok_varyans=1.00 ZORLA DEVAM (etiket kosusu)
+[INFO] [1798398054.608262654] [odometri_koprusu]: LiDAR ile PX4 arasindaki yon farki 90.0 derece, konum kuzey-dogu cercevesinde verilecek
+[INFO] [1798398054.608292713] [odometri_koprusu]: odometri saglikli, PX4'e veriliyor (eslesme 0.49)
+[INFO] [1798398055.069546686] [odometri_koprusu]: kamera PX4 konumuna hizalandi
+[INFO] [1798398055.594444601] [odometri_koprusu]: kamera LiDAR cercevesine hizalandi
+[WARN] [1798398396.094246783] [odometri_koprusu]: kamera odometrisi kayip, hizalama gecersiz
+[WARN] [1798398397.805109619] [odometri_koprusu]: odometri PX4'e verilmiyor: lost=0 varyans=0.0264 eslesme=0.24
+[INFO] [1798398397.956180055] [odometri_koprusu]: donen odometri kabul: 0.2 s kayip, PX4 tahminiyle fark 0.20 m
+[INFO] [1798398397.956208768] [odometri_koprusu]: odometri saglikli, PX4'e veriliyor (eslesme 0.36)
+[WARN] [1798398402.102992695] [odometri_koprusu]: odometri PX4'e verilmiyor: lost=0 varyans=0.0070 eslesme=0.15
+[INFO] [1798398402.232392990] [odometri_koprusu]: donen odometri kabul: 0.2 s kayip, PX4 tahminiyle fark 0.26 m
+[INFO] [1798398402.232433402] [odometri_koprusu]: odometri saglikli, PX4'e veriliyor (eslesme 0.32)
+[WARN] [1798398403.569724556] [odometri_koprusu]: odometri PX4'e verilmiyor: lost=0 varyans=0.0105 eslesme=0.22
+[INFO] [1798398403.983794996] [odometri_koprusu]: donen odometri kabul: 0.4 s kayip, PX4 tahminiyle fark 0.07 m
+[INFO] [1798398403.983826894] [odometri_koprusu]: odometri saglikli, PX4'e veriliyor (eslesme 0.32)
+[WARN] [1798398404.644693337] [odometri_koprusu]: odometri PX4'e verilmiyor: lost=0 varyans=0.0072 eslesme=0.02
+[INFO] [1798398404.906307373] [odometri_koprusu]: donen odometri kabul: 0.3 s kayip, PX4 tahminiyle fark 0.88 m
+[INFO] [1798398404.906342144] [odometri_koprusu]: odometri saglikli, PX4'e veriliyor (eslesme 0.32)
+[WARN] [1798398408.129690066] [odometri_koprusu]: odometri PX4'e verilmiyor: lost=1 varyans=9999.0000 eslesme=0.00
+[INFO] [1798398408.705264232] [odometri_koprusu]: donen odometri kabul: 0.5 s kayip, PX4 tahminiyle fark 0.55 m
+[INFO] [1798398408.705312750] [odometri_koprusu]: odometri saglikli, PX4'e veriliyor (eslesme 0.28)
+[WARN] [1798398411.506340403] [odometri_koprusu]: odometri PX4'e verilmiyor: lost=0 varyans=0.0100 eslesme=0.08
+[INFO] [1798398429.833128039] [rclcpp]: signal_handler(SIGINT/SIGTERM)

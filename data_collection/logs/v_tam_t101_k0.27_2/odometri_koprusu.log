@@ -1,0 +1,36 @@
+[INFO] [1798389120.139290191] [odometri_koprusu]: basladi: en_az_eslesme=0.24 en_cok_varyans=1.00 ZORLA DEVAM (etiket kosusu)
+[INFO] [1798389121.934818873] [odometri_koprusu]: kamera PX4 konumuna hizalandi
+[INFO] [1798389124.857657682] [odometri_koprusu]: LiDAR ile PX4 arasindaki yon farki 90.6 derece, konum kuzey-dogu cercevesinde verilecek
+[INFO] [1798389124.857704984] [odometri_koprusu]: odometri saglikli, PX4'e veriliyor (eslesme 0.66)
+[INFO] [1798389124.857711388] [odometri_koprusu]: kamera LiDAR cercevesine hizalandi
+[WARN] [1798389485.402293505] [odometri_koprusu]: kamera odometrisi kayip, hizalama gecersiz
+[WARN] [1798389491.798082514] [odometri_koprusu]: odometri PX4'e verilmiyor: lost=0 varyans=0.0097 eslesme=0.18
+[INFO] [1798389492.046539978] [odometri_koprusu]: donen odometri kabul: 0.3 s kayip, PX4 tahminiyle fark 0.39 m
+[INFO] [1798389492.046584601] [odometri_koprusu]: odometri saglikli, PX4'e veriliyor (eslesme 0.31)
+[WARN] [1798389493.041130723] [odometri_koprusu]: odometri PX4'e verilmiyor: lost=0 varyans=0.0133 eslesme=0.24
+[INFO] [1798389493.175383468] [odometri_koprusu]: donen odometri kabul: 0.2 s kayip, PX4 tahminiyle fark 0.20 m
+[INFO] [1798389493.175426748] [odometri_koprusu]: odometri saglikli, PX4'e veriliyor (eslesme 0.31)
+[WARN] [1798389494.252138791] [odometri_koprusu]: odometri PX4'e verilmiyor: lost=0 varyans=0.0062 eslesme=0.24
+[INFO] [1798389494.487581709] [odometri_koprusu]: donen odometri kabul: 0.3 s kayip, PX4 tahminiyle fark 0.25 m
+[INFO] [1798389494.487615383] [odometri_koprusu]: odometri saglikli, PX4'e veriliyor (eslesme 0.27)
+[WARN] [1798389494.911625069] [odometri_koprusu]: odometri PX4'e verilmiyor: lost=0 varyans=0.0079 eslesme=0.19
+[INFO] [1798389495.058169770] [odometri_koprusu]: donen odometri kabul: 0.2 s kayip, PX4 tahminiyle fark 0.28 m
+[INFO] [1798389495.058210778] [odometri_koprusu]: odometri saglikli, PX4'e veriliyor (eslesme 0.30)
+[WARN] [1798389496.266961982] [odometri_koprusu]: odometri PX4'e verilmiyor: lost=0 varyans=0.0190 eslesme=0.23
+[INFO] [1798389496.507720602] [odometri_koprusu]: donen odometri kabul: 0.3 s kayip, PX4 tahminiyle fark 0.37 m
+[INFO] [1798389496.507751177] [odometri_koprusu]: odometri saglikli, PX4'e veriliyor (eslesme 0.38)
+[INFO] [1798389499.962625377] [odometri_koprusu]: kamera LiDAR cercevesine hizalandi
+[WARN] [1798389499.986748392] [odometri_koprusu]: kamera odometrisi kayip, hizalama gecersiz
+[INFO] [1798389500.799357383] [odometri_koprusu]: kamera LiDAR cercevesine hizalandi
+[WARN] [1798389501.321444370] [odometri_koprusu]: kamera odometrisi kayip, hizalama gecersiz
+[INFO] [1798389502.396287350] [odometri_koprusu]: kamera LiDAR cercevesine hizalandi
+[WARN] [1798389502.625813312] [odometri_koprusu]: kamera odometrisi kayip, hizalama gecersiz
+[INFO] [1798389503.596545251] [odometri_koprusu]: kamera LiDAR cercevesine hizalandi
+[WARN] [1798389503.998076880] [odometri_koprusu]: kamera odometrisi kayip, hizalama gecersiz
+[INFO] [1798389505.935935209] [odometri_koprusu]: kamera LiDAR cercevesine hizalandi
+[WARN] [1798389506.145065471] [odometri_koprusu]: kamera odometrisi kayip, hizalama gecersiz
+[WARN] [1798389506.177481110] [odometri_koprusu]: odometri PX4'e verilmiyor: lost=0 varyans=0.0156 eslesme=0.16
+[INFO] [1798389506.421882425] [odometri_koprusu]: donen odometri kabul: 0.3 s kayip, PX4 tahminiyle fark 0.03 m
+[INFO] [1798389506.421912690] [odometri_koprusu]: odometri saglikli, PX4'e veriliyor (eslesme 0.36)
+[WARN] [1798389510.777261435] [odometri_koprusu]: odometri PX4'e verilmiyor: lost=0 varyans=0.0063 eslesme=0.19
+[INFO] [1798389531.467124713] [rclcpp]: signal_handler(SIGINT/SIGTERM)

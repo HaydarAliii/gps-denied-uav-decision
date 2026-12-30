@@ -1,0 +1,3 @@
+[INFO] [1798590352.419523963] [karar_dugumu]: basladi: en_uzun_bekleme=4.0 s donus_onayi=0.5 s
+[WARN] [1798590472.575160583] [karar_dugumu]: DURUM NORMAL > GPS_KAYBI t=90.196 hold=1
+[INFO] [1798590549.409887967] [rclcpp]: signal_handler(SIGINT/SIGTERM)

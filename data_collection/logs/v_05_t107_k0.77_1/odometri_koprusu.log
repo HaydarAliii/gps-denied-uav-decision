@@ -1,0 +1,6 @@
+[INFO] [1798499113.412256910] [odometri_koprusu]: basladi: en_az_eslesme=0.24 en_cok_varyans=1.00 ZORLA DEVAM (etiket kosusu)
+[INFO] [1798499117.154200067] [odometri_koprusu]: LiDAR ile PX4 arasindaki yon farki 90.1 derece, konum kuzey-dogu cercevesinde verilecek
+[INFO] [1798499117.154229685] [odometri_koprusu]: odometri saglikli, PX4'e veriliyor (eslesme 0.44)
+[INFO] [1798499117.204865638] [odometri_koprusu]: kamera PX4 konumuna hizalandi
+[INFO] [1798499117.416771037] [odometri_koprusu]: kamera LiDAR cercevesine hizalandi
+[INFO] [1798499366.935909444] [rclcpp]: signal_handler(SIGINT/SIGTERM)

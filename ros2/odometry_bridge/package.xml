@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>odometry_bridge</name>
+  <version>0.1.0</version>
+  <description>Node that checks RTAB-Map LiDAR odometry and gives it to the PX4 EKF2 filter</description>
+  <maintainer email="noreply@example.com">gps-denied-uav-decision</maintainer>
+  <license>TODO</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclcpp</depend>
+  <depend>nav_msgs</depend>
+  <depend>px4_msgs</depend>
+  <depend>rtabmap_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>tf2</depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

@@ -1,0 +1,260 @@
+{
+ "mlp (few inputs)": {
+  "threshold": 0.984345534482278,
+  "auc": 0.98,
+  "continue_recall": "3/10",
+  "false_continue": "0/10",
+  "false_continue_crashed": "0/2",
+  "flights": {
+   "v_05_t111_k0.3_1": {
+    "score": 0.0,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 20.71
+   },
+   "v_05_t111_k0.88_1": {
+    "score": 0.0,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 8.24
+   },
+   "v_05_t112_k0.28_1": {
+    "score": 0.0,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 39.65
+   },
+   "v_05_t112_k0.94_1": {
+    "score": 0.001,
+    "decision": "land",
+    "label": "continue",
+    "to_target_m": 2.72
+   },
+   "v_07_t111_k0.6_1": {
+    "score": 0.0,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 17.05
+   },
+   "v_07_t111_k0.77_1": {
+    "score": 0.0,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 18.87
+   },
+   "v_07_t112_k0.46_1": {
+    "score": 0.0,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 14.62
+   },
+   "v_07_t112_k0.94_1": {
+    "score": 0.614,
+    "decision": "land",
+    "label": "continue",
+    "to_target_m": 2.3
+   },
+   "v_10_t111_k0.24_1": {
+    "score": 0.0,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 21.63
+   },
+   "v_10_t111_k0.94_1": {
+    "score": 0.805,
+    "decision": "land",
+    "label": "continue",
+    "to_target_m": 2.14
+   },
+   "v_10_t112_k0.62_1": {
+    "score": 0.0,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 9.23
+   },
+   "v_10_t112_k0.95_1": {
+    "score": 1.0,
+    "decision": "continue",
+    "label": "continue",
+    "to_target_m": 0.93
+   },
+   "v_25_t111_k0.12_1": {
+    "score": 0.0,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 15.18
+   },
+   "v_25_t111_k0.87_1": {
+    "score": 0.333,
+    "decision": "land",
+    "label": "continue",
+    "to_target_m": 2.33
+   },
+   "v_25_t112_k0.7_1": {
+    "score": 0.003,
+    "decision": "land",
+    "label": "continue",
+    "to_target_m": 2.64
+   },
+   "v_25_t112_k0.92_1": {
+    "score": 1.0,
+    "decision": "continue",
+    "label": "continue",
+    "to_target_m": 0.95
+   },
+   "v_tam_t111_k0.68_1": {
+    "score": 0.024,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 5.51
+   },
+   "v_tam_t111_k0.86_1": {
+    "score": 0.998,
+    "decision": "continue",
+    "label": "continue",
+    "to_target_m": 0.61
+   },
+   "v_tam_t112_k0.69_1": {
+    "score": 0.598,
+    "decision": "land",
+    "label": "continue",
+    "to_target_m": 1.43
+   },
+   "v_tam_t112_k0.76_1": {
+    "score": 0.962,
+    "decision": "land",
+    "label": "continue",
+    "to_target_m": 0.85
+   }
+  }
+ },
+ "rule (remaining path)": {
+  "threshold": -44.163999999999994,
+  "auc": 0.9500000000000001,
+  "continue_recall": "3/10",
+  "false_continue": "0/10",
+  "false_continue_crashed": "0/2",
+  "flights": {
+   "v_05_t111_k0.3_1": {
+    "score": -667.16,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 20.71
+   },
+   "v_05_t111_k0.88_1": {
+    "score": -113.64,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 8.24
+   },
+   "v_05_t112_k0.28_1": {
+    "score": -508.36,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 39.65
+   },
+   "v_05_t112_k0.94_1": {
+    "score": -42.338,
+    "decision": "continue",
+    "label": "continue",
+    "to_target_m": 2.72
+   },
+   "v_07_t111_k0.6_1": {
+    "score": -380.37,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 17.05
+   },
+   "v_07_t111_k0.77_1": {
+    "score": -218.25,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 18.87
+   },
+   "v_07_t112_k0.46_1": {
+    "score": -380.57,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 14.62
+   },
+   "v_07_t112_k0.94_1": {
+    "score": -41.853,
+    "decision": "continue",
+    "label": "continue",
+    "to_target_m": 2.3
+   },
+   "v_10_t111_k0.24_1": {
+    "score": -724.15,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 21.63
+   },
+   "v_10_t111_k0.94_1": {
+    "score": -56.496,
+    "decision": "land",
+    "label": "continue",
+    "to_target_m": 2.14
+   },
+   "v_10_t112_k0.62_1": {
+    "score": -268.91,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 9.23
+   },
+   "v_10_t112_k0.95_1": {
+    "score": -35.125,
+    "decision": "continue",
+    "label": "continue",
+    "to_target_m": 0.93
+   },
+   "v_25_t111_k0.12_1": {
+    "score": -838.73,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 15.18
+   },
+   "v_25_t111_k0.87_1": {
+    "score": -123.63,
+    "decision": "land",
+    "label": "continue",
+    "to_target_m": 2.33
+   },
+   "v_25_t112_k0.7_1": {
+    "score": -210.99,
+    "decision": "land",
+    "label": "continue",
+    "to_target_m": 2.64
+   },
+   "v_25_t112_k0.92_1": {
+    "score": -56.771,
+    "decision": "land",
+    "label": "continue",
+    "to_target_m": 0.95
+   },
+   "v_tam_t111_k0.68_1": {
+    "score": -304.97,
+    "decision": "land",
+    "label": "land",
+    "to_target_m": 5.51
+   },
+   "v_tam_t111_k0.86_1": {
+    "score": -132.7,
+    "decision": "land",
+    "label": "continue",
+    "to_target_m": 0.61
+   },
+   "v_tam_t112_k0.69_1": {
+    "score": -218.18,
+    "decision": "land",
+    "label": "continue",
+    "to_target_m": 1.43
+   },
+   "v_tam_t112_k0.76_1": {
+    "score": -169.08,
+    "decision": "land",
+    "label": "continue",
+    "to_target_m": 0.85
+   }
+  }
+ }
+}

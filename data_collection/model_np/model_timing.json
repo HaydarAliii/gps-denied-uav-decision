@@ -1,0 +1,10 @@
+{
+  "repeats": 10000,
+  "load_ms": 42.4641,
+  "median_us": 9.699,
+  "p99_us": 33.699,
+  "max_us": 600.887,
+  "peak_memory_kb": 32560,
+  "before_model_kb": 6992,
+  "checksum": 9640.92
+}

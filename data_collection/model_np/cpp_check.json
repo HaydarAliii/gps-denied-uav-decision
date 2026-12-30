@@ -1,0 +1,18 @@
+{
+  "flights": 218,
+  "cpp_no_decision": [],
+  "max_relative_input_difference": {
+    "remaining_path_m": 3.977792797140107e-05,
+    "structural_complexity_before": 4.670892393695841e-05,
+    "structural_complexity_mean": 4.323987538942691e-05,
+    "variance_before": 4.221158865486362e-05,
+    "inlier_ratio_before": 1.6028134885863997e-05,
+    "icp_correspondences_before": 7.014196734087931e-06,
+    "camera_diff_before": 3.8985416340038664e-05,
+    "camera_diff_last": 4.58564307078147e-05
+  },
+  "max_probability_difference": 0.0006959485779201025,
+  "different_decision": [],
+  "continue_python": 34,
+  "continue_cpp": 34
+}

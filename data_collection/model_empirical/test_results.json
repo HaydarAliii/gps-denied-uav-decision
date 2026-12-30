@@ -1,0 +1,500 @@
+{
+  "mlp": {
+    "threshold": 0.9932183267748363,
+    "auc": 0.7763157894736842,
+    "continue_recall": "1/2",
+    "false_continue": "4/38",
+    "false_continue_crashed": "1/3",
+    "flights": {
+      "v_05_t105_k0.15_1": {
+        "score": 0.0,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 43.57
+      },
+      "v_05_t105_k0.37_1": {
+        "score": 0.0,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 27.01
+      },
+      "v_05_t105_k0.44_1": {
+        "score": 0.0,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 20.85
+      },
+      "v_05_t105_k0.91_1": {
+        "score": 0.027,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 4.53
+      },
+      "v_05_t106_k0.44_1": {
+        "score": 0.0,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 24.43
+      },
+      "v_05_t106_k0.56_1": {
+        "score": 0.0,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 30.13
+      },
+      "v_05_t106_k0.7_1": {
+        "score": 0.0,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 42.3
+      },
+      "v_05_t106_k0.8_1": {
+        "score": 0.001,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 11.95
+      },
+      "v_07_t105_k0.28_1": {
+        "score": 0.0,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 31.38
+      },
+      "v_07_t105_k0.48_1": {
+        "score": 0.0,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 124.07
+      },
+      "v_07_t105_k0.59_1": {
+        "score": 0.0,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 19.8
+      },
+      "v_07_t105_k0.94_1": {
+        "score": 0.004,
+        "decision": "land",
+        "label": "continue",
+        "to_target_m": 2.91
+      },
+      "v_07_t106_k0.31_1": {
+        "score": 0.0,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 25.61
+      },
+      "v_07_t106_k0.36_1": {
+        "score": 0.0,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 39.02
+      },
+      "v_07_t106_k0.48_1": {
+        "score": 0.0,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 38.42
+      },
+      "v_07_t106_k0.78_1": {
+        "score": 0.003,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 11.3
+      },
+      "v_10_t105_k0.35_1": {
+        "score": 0.0,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 42.03
+      },
+      "v_10_t105_k0.48_1": {
+        "score": 0.006,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 41.21
+      },
+      "v_10_t105_k0.4_1": {
+        "score": 0.001,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 38.31
+      },
+      "v_10_t105_k0.92_1": {
+        "score": 0.183,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 3.48
+      },
+      "v_10_t106_k0.29_1": {
+        "score": 0.002,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 18.18
+      },
+      "v_10_t106_k0.51_1": {
+        "score": 0.002,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 12.2
+      },
+      "v_10_t106_k0.54_1": {
+        "score": 0.006,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 21.56
+      },
+      "v_10_t106_k0.86_1": {
+        "score": 0.506,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 6.04
+      },
+      "v_25_t105_k0.12_1": {
+        "score": 0.0,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 48.96
+      },
+      "v_25_t105_k0.33_1": {
+        "score": 0.002,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 10.56
+      },
+      "v_25_t105_k0.51_1": {
+        "score": 0.008,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 15.62
+      },
+      "v_25_t105_k0.85_1": {
+        "score": 0.952,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 4.84
+      },
+      "v_25_t106_k0.14_1": {
+        "score": 0.001,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 14.19
+      },
+      "v_25_t106_k0.49_1": {
+        "score": 0.154,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 22.58
+      },
+      "v_25_t106_k0.5_1": {
+        "score": 0.463,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 7.23
+      },
+      "v_25_t106_k0.82_1": {
+        "score": 0.04,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 3.24
+      },
+      "v_tam_t105_k0.49_1": {
+        "score": 0.759,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 12.7
+      },
+      "v_tam_t105_k0.53_1": {
+        "score": 0.995,
+        "decision": "continue",
+        "label": "land",
+        "to_target_m": 28.23
+      },
+      "v_tam_t105_k0.57_1": {
+        "score": 1.0,
+        "decision": "continue",
+        "label": "land",
+        "to_target_m": 11.44
+      },
+      "v_tam_t105_k0.81_1": {
+        "score": 1.0,
+        "decision": "continue",
+        "label": "continue",
+        "to_target_m": 2.31
+      },
+      "v_tam_t106_k0.34_1": {
+        "score": 0.997,
+        "decision": "continue",
+        "label": "land",
+        "to_target_m": 5.47
+      },
+      "v_tam_t106_k0.62_1": {
+        "score": 0.968,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 7.05
+      },
+      "v_tam_t106_k0.63_1": {
+        "score": 0.992,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 6.16
+      },
+      "v_tam_t106_k0.78_1": {
+        "score": 1.0,
+        "decision": "continue",
+        "label": "land",
+        "to_target_m": 5.38
+      }
+    }
+  },
+  "rule (remaining path)": {
+    "threshold": -90.355,
+    "auc": 0.9210526315789473,
+    "continue_recall": "1/2",
+    "false_continue": "1/38",
+    "false_continue_crashed": "0/3",
+    "flights": {
+      "v_05_t105_k0.15_1": {
+        "score": -903.6,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 43.57
+      },
+      "v_05_t105_k0.37_1": {
+        "score": -670.34,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 27.01
+      },
+      "v_05_t105_k0.44_1": {
+        "score": -596.25,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 20.85
+      },
+      "v_05_t105_k0.91_1": {
+        "score": -94.713,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 4.53
+      },
+      "v_05_t106_k0.44_1": {
+        "score": -522.71,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 24.43
+      },
+      "v_05_t106_k0.56_1": {
+        "score": -411.16,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 30.13
+      },
+      "v_05_t106_k0.7_1": {
+        "score": -281.34,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 42.3
+      },
+      "v_05_t106_k0.8_1": {
+        "score": -186.68,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 11.95
+      },
+      "v_07_t105_k0.28_1": {
+        "score": -765.64,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 31.38
+      },
+      "v_07_t105_k0.48_1": {
+        "score": -552.93,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 124.07
+      },
+      "v_07_t105_k0.59_1": {
+        "score": -434.58,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 19.8
+      },
+      "v_07_t105_k0.94_1": {
+        "score": -62.476,
+        "decision": "continue",
+        "label": "continue",
+        "to_target_m": 2.91
+      },
+      "v_07_t106_k0.31_1": {
+        "score": -644.98,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 25.61
+      },
+      "v_07_t106_k0.36_1": {
+        "score": -599.16,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 39.02
+      },
+      "v_07_t106_k0.48_1": {
+        "score": -486.35,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 38.42
+      },
+      "v_07_t106_k0.78_1": {
+        "score": -206.01,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 11.3
+      },
+      "v_10_t105_k0.35_1": {
+        "score": -691.26,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 42.03
+      },
+      "v_10_t105_k0.48_1": {
+        "score": -553.6,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 41.21
+      },
+      "v_10_t105_k0.4_1": {
+        "score": -638.5,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 38.31
+      },
+      "v_10_t105_k0.92_1": {
+        "score": -84.049,
+        "decision": "continue",
+        "label": "land",
+        "to_target_m": 3.48
+      },
+      "v_10_t106_k0.29_1": {
+        "score": -663.09,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 18.18
+      },
+      "v_10_t106_k0.51_1": {
+        "score": -457.79,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 12.2
+      },
+      "v_10_t106_k0.54_1": {
+        "score": -429.9,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 21.56
+      },
+      "v_10_t106_k0.86_1": {
+        "score": -130.88,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 6.04
+      },
+      "v_25_t105_k0.12_1": {
+        "score": -935.06,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 48.96
+      },
+      "v_25_t105_k0.33_1": {
+        "score": -712.63,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 10.56
+      },
+      "v_25_t105_k0.51_1": {
+        "score": -520.98,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 15.62
+      },
+      "v_25_t105_k0.85_1": {
+        "score": -158.33,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 4.84
+      },
+      "v_25_t106_k0.14_1": {
+        "score": -803.31,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 14.19
+      },
+      "v_25_t106_k0.49_1": {
+        "score": -476.88,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 22.58
+      },
+      "v_25_t106_k0.5_1": {
+        "score": -467.79,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 7.23
+      },
+      "v_25_t106_k0.82_1": {
+        "score": -168.32,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 3.24
+      },
+      "v_tam_t105_k0.49_1": {
+        "score": -542.61,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 12.7
+      },
+      "v_tam_t105_k0.53_1": {
+        "score": -500.59,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 28.23
+      },
+      "v_tam_t105_k0.57_1": {
+        "score": -457.75,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 11.44
+      },
+      "v_tam_t105_k0.81_1": {
+        "score": -201.55,
+        "decision": "land",
+        "label": "continue",
+        "to_target_m": 2.31
+      },
+      "v_tam_t106_k0.34_1": {
+        "score": -617.28,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 5.47
+      },
+      "v_tam_t106_k0.62_1": {
+        "score": -355.26,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 7.05
+      },
+      "v_tam_t106_k0.63_1": {
+        "score": -346.13,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 6.16
+      },
+      "v_tam_t106_k0.78_1": {
+        "score": -205.08,
+        "decision": "land",
+        "label": "land",
+        "to_target_m": 5.38
+      }
+    }
+  }
+}

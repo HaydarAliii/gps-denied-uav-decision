@@ -1,0 +1,24 @@
+{
+  "inputs": [
+    "remaining_path_m",
+    "structural_complexity_before",
+    "structural_complexity_mean",
+    "variance_before",
+    "inlier_ratio_before",
+    "icp_correspondences_before",
+    "camera_diff_before",
+    "camera_diff_last"
+  ],
+  "threshold": 0.984345534482278,
+  "threshold_method": "np",
+  "input_name": "input",
+  "output_name": "probabilities",
+  "continue_column": 1,
+  "comparison": {
+    "flights": 218,
+    "max_probability_difference": 3.2386516051752245e-06,
+    "flights_with_different_decision": [],
+    "flights_within_1e4_of_threshold": 0,
+    "continue_count": 34
+  }
+}

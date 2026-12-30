@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sdf version="1.9">
+  <!-- Patterned ground. On the earlier plain green ground the optical flow camera could not measure velocity
+       (22.12.2026). The plane for collision and LiDAR is the same, only the look changed. -->
+  <model name="forest_ground">
+    <static>true</static>
+    <link name="link">
+      <collision name="collision"><geometry><plane><normal>0 0 1</normal><size>300 300</size></plane></geometry></collision>
+      <visual name="visual">
+        <geometry><mesh><uri>model://forest_ground/meshes/ground.obj</uri></mesh></geometry>
+        <material>
+          <diffuse>1 1 1 1</diffuse>
+          <specular>0 0 0 1</specular>
+          <pbr><metal>
+            <albedo_map>model://forest_ground/materials/textures/ground.png</albedo_map>
+            <roughness>1.0</roughness><metalness>0.0</metalness>
+          </metal></pbr>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>

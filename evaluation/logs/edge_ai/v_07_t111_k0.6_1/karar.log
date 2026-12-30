@@ -1,0 +1,14 @@
+[INFO] [1798575022.679340106] [karar_dugumu]: edge_ai: model ~/GP/Veri_Toplama/model_np/mlp.onnx esik 0.984346
+[INFO] [1798575022.680930308] [karar_dugumu]: karar_yontemi edge_ai
+[INFO] [1798575022.693049370] [karar_dugumu]: basladi: en_uzun_bekleme=4.0 s donus_onayi=0.5 s
+[WARN] [1798575262.519414964] [karar_dugumu]: DURUM NORMAL > GPS_KAYBI t=178.936 hold=1
+[WARN] [1798575268.066380563] [karar_dugumu]: edge_ai karar IN p=0.000000 kalan_yol=380.9 m yk_once=0.061 yk_ort=0.076 var=0.01503 esl=0.315 icp=7896 kf_once=0.131 kf_son=0.584 durum=GPS_KAYBI
+[WARN] [1798575268.067485666] [karar_dugumu]: edge_ai: in karari uygulandi
+[WARN] [1798575268.067511565] [karar_dugumu]: DURUM GPS_KAYBI > GUVENLI t=182.996 hold=1
+[INFO] [1798575268.067520625] [karar_dugumu]: fren noktasi: kuzey 593.0 dogu -30.6 (hiz 4.0 m/s, fren 5.2 m, harita 1741 tarama)
+[INFO] [1798575268.236047322] [karar_dugumu]: bos yer: kuzey 592.8 dogu -30.8 (fren noktasina 0.3 m)
+[INFO] [1798575268.236089372] [karar_dugumu]: konum guvenilir (eph 0.21 m), secilen yere varis bekleniyor (uzaklik 4.94 m)
+[INFO] [1798575268.244042133] [karar_dugumu]: PX4 kabul etti: DUR t=183.116
+[WARN] [1798575272.970815785] [karar_dugumu]: secilen yere varildi: uzaklik 0.24 m hiz 0.19 m/s eph 0.21 m, 3.2 s sonra iniliyor
+[INFO] [1798575272.984830363] [karar_dugumu]: PX4 kabul etti: IN t=186.176
+[INFO] [1798575301.899576508] [rclcpp]: signal_handler(SIGINT/SIGTERM)

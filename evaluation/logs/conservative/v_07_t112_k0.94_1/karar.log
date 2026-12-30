@@ -1,0 +1,13 @@
+[INFO] [1798585762.508125746] [karar_dugumu]: karar_yontemi temkinli
+[INFO] [1798585762.518049092] [karar_dugumu]: basladi: en_uzun_bekleme=4.0 s donus_onayi=0.5 s
+[WARN] [1798586036.337455074] [karar_dugumu]: DURUM NORMAL > GPS_KAYBI t=204.408 hold=1
+[WARN] [1798586042.018736341] [karar_dugumu]: temkinli karar IN p=0.060587 kalan_yol=42.4 m yk_once=0.062 yk_ort=0.061 var=0.01245 esl=0.321 icp=8054 kf_once=0.138 kf_son=0.606 durum=GPS_KAYBI
+[WARN] [1798586042.031142733] [karar_dugumu]: temkinli: in karari uygulandi
+[WARN] [1798586042.031185984] [karar_dugumu]: DURUM GPS_KAYBI > GUVENLI t=208.508 hold=1
+[INFO] [1798586042.031206194] [karar_dugumu]: fren noktasi: kuzey -539.2 dogu -302.6 (hiz 4.0 m/s, fren 5.1 m, harita 1994 tarama)
+[INFO] [1798586042.235322800] [karar_dugumu]: bos yer: kuzey -539.2 dogu -302.8 (fren noktasina 0.1 m)
+[INFO] [1798586042.235392119] [karar_dugumu]: konum guvenilir (eph 0.21 m), secilen yere varis bekleniyor (uzaklik 5.23 m)
+[INFO] [1798586042.237744171] [karar_dugumu]: PX4 kabul etti: DUR t=208.564
+[WARN] [1798586044.614024686] [karar_dugumu]: secilen yere varildi: uzaklik 0.05 m hiz 0.16 m/s eph 0.21 m, 1.9 s sonra iniliyor
+[INFO] [1798586044.618307412] [karar_dugumu]: PX4 kabul etti: IN t=210.368
+[INFO] [1798586073.378865678] [rclcpp]: signal_handler(SIGINT/SIGTERM)

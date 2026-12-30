@@ -1,0 +1,5 @@
+[INFO] [1798589278.988400880] [karar_dugumu]: karar_yontemi temkinli
+[INFO] [1798589279.002352404] [karar_dugumu]: basladi: en_uzun_bekleme=4.0 s donus_onayi=0.5 s
+[WARN] [1798589420.095949578] [karar_dugumu]: DURUM NORMAL > GPS_KAYBI t=102.900 hold=1
+[WARN] [1798589425.636058405] [karar_dugumu]: temkinli karar DEVAM p=0.700573 kalan_yol=61.8 m yk_once=0.688 yk_ort=0.701 var=0.00851 esl=0.293 icp=7099 kf_once=0.130 kf_son=0.078 durum=GPS_KAYBI
+[INFO] [1798589477.509671652] [rclcpp]: signal_handler(SIGINT/SIGTERM)

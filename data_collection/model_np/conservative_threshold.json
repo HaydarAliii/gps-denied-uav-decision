@@ -1,0 +1,10 @@
+{
+  "input": "structural_complexity_mean",
+  "threshold": 0.6610500000000001,
+  "training_flights": 198,
+  "training_continue": 50,
+  "auc": 0.7258108108108108,
+  "continue_recall": 4,
+  "false_continue": 2,
+  "false_continue_denominator": 148
+}
